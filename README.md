@@ -42,8 +42,6 @@ What do Formula 1 fans actually talk about online? From a 45,000-tweet sample, c
 
 - **[Lumina](https://github.com/itzadx-sudo/Lumina):** an exoplanet classifier for the NASA Space Apps Challenge 2025 that sorts Kepler signals into confirmed planets, candidates and false positives. I led the team of six, prepared the dataset and built the interface.
 - **[Mental Health Sentiment Analysis](https://github.com/itzadx-sudo/Mental-Health-Sentiment-Analysis):** a six-page Dash dashboard on 49,645 statements across seven categories. I led its design and build in a team of five.
-- **SDG 11 Urban Sustainability:** a solo Power BI report on four UN city datasets, ending in a clear answer: fix public transport first.
-- **Nike Store Inventory Redesign:** a solo study of one UAE store's restocking process, mapped and redesigned in BPMN 2.0.
 
 ## Tools
 
